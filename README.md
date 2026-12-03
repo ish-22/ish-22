@@ -15,9 +15,11 @@
 
 ![My Skills](https://skillicons.dev/icons?i=react,nextjs,angular,typescript,nodejs,php,laravel,dotnet,mysql,postgres,mongodb,aws,azure,docker,electron,postman,git,github)
 
-### 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ish-22&show_icons=true&theme=tokyonight&hide_border=true)
+### 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=ish-22&theme=tokyonight&hide_border=true)
+
 
 ### 🌐 Connect With Me
 
