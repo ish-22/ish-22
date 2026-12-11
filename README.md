@@ -20,10 +20,7 @@
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=ish-22&theme=tokyonight&hide_border=true)
 
-
 ### 🌐 Connect With Me
-
-
 
 <a href="https://ishan-chinthaka.vercel.app/" target="_blank" rel="noopener noreferrer">Portfolio</a> |
 <a href="https://github.com/ish-22" target="_blank" rel="noopener noreferrer">GitHub</a> |
