@@ -1,6 +1,6 @@
 # Hi, I'm Ishan Chinthaka 👋
 
-### Associate Software Engineer | Full Stack Developer
+###Software Engineer | Full Stack Developer
 
 💻 Passionate about building modern web applications and scalable software solutions.
 
